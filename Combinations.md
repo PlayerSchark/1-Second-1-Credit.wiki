@@ -1,0 +1,2 @@
+Combinations:
+To combine it with other mods you have to install the mod normally (like in the tutorial). Now if you wish to Play it with other mods you have to select your mod fom ingame. Than start new and normally both mods are loaded :D
