@@ -15,7 +15,7 @@
 > * wait til it is downladed
 > * go to your Library
 > * go in the rider games
-> * choose `Star Wars™ Empire at War: Gold Pack` in the sidebar
+> * choose `Forces of Corruption` in the sidebar
 > * Rightklick on the gamename
 > * klcik on properties (at the bottom)
 > * (general)Startoptions
