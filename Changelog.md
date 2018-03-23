@@ -1,6 +1,9 @@
-Changelog:
+> Changelog:
 
-- 1.3 fixed MDU buildings, Executer(conquest) and Techupgrades(conquest)
-- 1.2 Added music, that you know, that the mod is activated
-- 1.1 Added more and better Unit Caps
-- 1.0 realeas
+> - 1.5 Added EAW compatibility
+> - 1.4 oops... :/ wrong file xd - here i the right one xd
+> - 1.4 i hope i fixed the display bug ingame xd
+> - 1.3 fixed MDU buildings, Executer(conquest) and Techupgrades(conquest)
+> - 1.2 Added music, that you know, that the mod is activated
+> - 1.1 Added more and better Unit Caps
+> - 1.0 realeas
