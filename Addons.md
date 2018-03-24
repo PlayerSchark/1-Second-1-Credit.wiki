@@ -6,6 +6,7 @@ Versionsyntax: `Name-RequiredGame`
 Addon Modpathsyntax: `Modpath=..\..\..\workshop\content\32470\1332872024\ADDON_NAME`
 
 Example:
+
 Modname: _NO-AI_ for _FOC_:
 `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-FOC`
 
@@ -18,5 +19,30 @@ Available Addons:
 
 ***
 
+### NO-AI:
+Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-FOC`
 
-RAW
+***
+
+### RAW:
+Extract `RAWAddon.zip` . Check that the Folder structure is like so:
+
+`Steam\steamapps\workshop\content\32470\1332872024`
+>-Data
+
+>-EAW
+
+>-FOC
+
+>-No-AI-Addon
+
+>-RAW-Foc
+
+>-changelog.txt
+
+>-main_image.jpg
+
+Then you can set the modpath.
+For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-FOC`
+
+
