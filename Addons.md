@@ -13,18 +13,25 @@ Modname: _NO-AI_ for _FOC_:
 
 
 Available Addons:
-* No-AI-FOC (this is an addon that disables the AI Compleatly)
-* RAW-FOC ([How to install](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons))
+* [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
+* [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 
 
 ***
 
-### NO-AI:
+## NO-AI:
+### Explanation:
+this is an addon that disables the AI Compleatly
+### How to install:
 Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-FOC`
 
 ***
 
-### RAW:
+## RAW:
+### Explanation:
+This is an addon, that let you Play **R**epublic **A**t **W**ar (RAW)
+
+### How to install:
 Extract `RAWAddon.zip` . Check that the Folder structure is like so:
 
 `Steam\steamapps\workshop\content\32470\1332872024`
