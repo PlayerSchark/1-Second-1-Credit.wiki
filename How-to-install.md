@@ -22,6 +22,6 @@
 > * and write `Modpath=..\..\..\workshop\content\32470\1332872024\FOC`
 
 ### Addons:
-https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons
+> * https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons
 
 now you can play, if you hear the Cantina Remix it is Done ;)
