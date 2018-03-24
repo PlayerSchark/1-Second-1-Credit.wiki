@@ -1,5 +1,3 @@
-## Addons:
-
 To combine it with other mods you have to download the mod. Now if you wish to Play it with other mods you have to lauch the right addon for your mod, **it is highly important that you've the same version installed, that is comaptible for the Game!**
 
 Versionsyntax: `Name-RequiredGame`
@@ -16,3 +14,9 @@ Modname: _NO-AI_ for _FOC_:
 Available Addons:
 * No-AI-FOC (this is an addon that disables the AI Compleatly)
 * RAW-FOC ([How to install](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons))
+
+
+***
+
+
+RAW
