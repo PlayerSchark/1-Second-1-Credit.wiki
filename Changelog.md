@@ -1,5 +1,6 @@
 > Changelog:
 
+> - 1.7 Added NO-AI addon
 > - 1.6 Fixed Ground Buildings, Fixed Space Buildings, Fixed DeathStar, Fixed StarDestroyer and some other stuff
 > - 1.5 Added EAW compatibility
 > - 1.4 oops... :/ wrong file xd - here i the right one xd
