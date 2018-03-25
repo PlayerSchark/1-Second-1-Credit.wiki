@@ -13,9 +13,19 @@ Modname: _NO-AI_ for _FOC_:
 
 
 Available Addons:
+* [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
+* [HEROES-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 
+***
+
+## HEROES:
+### Explanation:
+this is an addon that allows you to buy infinity Heroes and Unlock the Executer in skirmish and let you build more deathstars and more Executors(DathVader) in GC
+### How to install :
+> * EAW Modpath=..\..\..\workshop\content\32470\1332872024\HEROES-EAW`
+> * FOC Modpath=..\..\..\workshop\content\32470\1332872024\HEROES-FOC`
 
 ***
 
