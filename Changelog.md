@@ -1,5 +1,6 @@
 > Changelog:
 
+> - 1.9 Added HEROES-FOC Addon; Added HEROES-EAW Addon
 > - 1.8 Added RAW addon; Added splashes; now you are able to start the mod from Ingame(only from FOC) fixed some other small stuff
 > - 1.7 Added NO-AI addon
 > - 1.6 Fixed Ground Buildings, Fixed Space Buildings, Fixed DeathStar, Fixed StarDestroyer and some other stuff
