@@ -42,7 +42,7 @@ Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\3
 This is an addon, that let you Play **R**epublic **A**t **W**ar (RAW)
 
 ### How to install:
-Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://www.win-rar.com/download.html?&L=1) to do that. Than check that the following folders and documents are in the main foldee from steam) `1332872024`:
+Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://www.win-rar.com/download.html?&L=1) to do that. Than check that the following folders and documents are in the main folder(the folder with the mod ID `1332872024`)
 
 `Steam\steamapps\workshop\content\32470\1332872024`
 > * Data
