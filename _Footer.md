@@ -1,1 +1,2 @@
-### IF YOU LIKE MY MOD AND HIS ADDONS GIVE ME A POSITIVE REVIEW
+### IF YOU LIKE MY MOD, HIS ADDONS AND THE WIKI GIVE ME A POSITIVE REVIEW
+([back to Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1332872024))
