@@ -15,7 +15,9 @@ Modname: _NO-AI_ for _FOC_:
 Available Addons:
 * [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [HEROES-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
+* [Lite](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
 * [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
+* [NO-AI-Lite](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 
 ***
@@ -29,11 +31,29 @@ this is an addon that allows you to buy infinity Heroes and Unlock the Executer 
 
 ***
 
+## Lite:
+### Explanation:
+this is an addon that give you a Unit-Limit, for Space 100 and ground 100 (2 Player 150, 3 Player 200 4 Player 250 5 Player 300). And ervery unit has 1 Point
+### How to install:
+Go to your startoptions and set the Modpath\
+FOC: `Modpath=..\..\..\workshop\content\32470\1332872024\1C1S-Lite-FOC`\
+EAW: `Modpath=..\..\..\workshop\content\32470\1332872024\1C1S-Lite-EAW`
+
+***
+
 ## NO-AI:
 ### Explanation:
-this is an addon that disables the AI Compleatly
+this is an addon that disables the AI Compleatly 
 ### How to install:
 Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-FOC`
+
+***
+
+## NO-AI-Lite:
+### Explanation:
+this is an addon that disables the AI Compleatly and give you a Unit-Limit, for Space 100 and ground 100 (2 Player 150, 3 Player 200 4 Player 250 5 Player 300). And ervery unit has 1 Point
+### How to install:
+Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-Lite-FOC`
 
 ***
 
