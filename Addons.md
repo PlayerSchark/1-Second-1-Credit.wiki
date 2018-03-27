@@ -15,9 +15,10 @@ Modname: _NO-AI_ for _FOC_:
 Available Addons:
 * [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [HEROES-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
-* [Lite](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
+* [LiteEAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
+* [Lite-FOC(https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
 * [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
-* [NO-AI-Lite](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai-lite)
+* [NO-AI-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 
 ***
