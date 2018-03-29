@@ -30,3 +30,5 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 > * the exception here is that FOC can be started from Ingame (**only FOC**)
 #### Game Crashed:
 > * Some times the game crashes, because there are to many Units (Entities) on the field, to fix that you can install the [NO-AI-FOC Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
+> * Check, that you use a FOC-Version if you want to start FOC with a mod.
+> * Check, that you use a EAW-Version if you want to start EAW with a mod.
