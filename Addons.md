@@ -81,4 +81,4 @@ For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-
 \
 \
 _Disclaimer:_\
-_The maincode of some Addons won't be made by me, I've ony adjusted the code so, that it fits to 1C1S_
+_The maincode (defined as sounds, XML files, Maps etc.) of some Addons wasn't be made by me, I've ony adjusted the code so, that it fits to 1C1S_
