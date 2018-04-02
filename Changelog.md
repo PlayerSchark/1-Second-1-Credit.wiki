@@ -1,5 +1,6 @@
 > Changelog:
 
+test
 > - 1.10 Added NO-AI-Lite addon; Added 1C1S-Lite-EAW; Added 1C1S-Lite-FOC; fixed soundbugs 
 > - 1.9 Added HEROES-FOC Addon; Added HEROES-EAW Addon
 > - 1.8 Added RAW addon; Added splashes; now you are able to start the mod from Ingame(only from FOC) fixed some other small stuff
