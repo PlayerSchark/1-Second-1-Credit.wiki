@@ -7,22 +7,20 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 4. [Game Crashed](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#game-crashed)
 ***
 #### Checking your Structure:
-> Check that the Folder structure is like so:
+> Check that the Folder structure is like so (maybe there are another Folders from upcumming updates):
 >
-> `Steam\steamapps\workshop\content\32470\1332872024`
-> >-Data
->
-> >-EAW
->
-> >-FOC
->
-> >-No-AI-Addon
->
-> >-RAW-Foc
->
-> >-changelog.txt
-> 
-> >-main_image.jpg
+> 1332872024\ \
+>  ├Data\
+>  ├EAW\
+>  │ └──Data\
+>  ├FOC\
+>  │ └──Data\
+>  ├No-AI-Addon\
+>  │ └──Data\
+>  ├RAW-Foc\
+>  │ └──Data\
+>  ├changelog.txt\
+>  └main_image.jpg\
 #### Checking your Version:
 > * maybe you don't have the latest Version Installed. Check that the latest Uploadtext in `changelog.txt` is the same as [here](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Changelog) and on [Steam](http://steamcommunity.com/sharedfiles/filedetails/changelog/1332872024)
 #### Cecking your Modpath:
