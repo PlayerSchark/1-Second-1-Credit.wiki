@@ -27,8 +27,8 @@ Available Addons:
 ### Explanation:
 this is an addon that allows you to buy infinity Heroes and Unlock the Executer in skirmish and let you build more deathstars and more Executors(DathVader) in GC
 ### How to install :
-> * EAW Modpath=..\..\..\workshop\content\32470\1332872024\HEROES-EAW`
-> * FOC Modpath=..\..\..\workshop\content\32470\1332872024\HEROES-FOC`
+> * EAW `Modpath=..\..\..\workshop\content\32470\1332872024\HEROES-EAW`
+> * FOC `Modpath=..\..\..\workshop\content\32470\1332872024\HEROES-FOC`
 
 ***
 
