@@ -20,7 +20,7 @@ Available Addons:
 * [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
 * [NO-AI-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai-lite)
 * [MAPS-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps)
-* [MAPS-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps-lite)
+* [MAPS-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 * [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
 * [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
