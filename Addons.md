@@ -109,4 +109,4 @@ I've spend a lot of sparetime into this projekt and sometimes it was hart to me 
 \
 \
 ###### _Disclaimer:_
-_The maincode (defined as sounds, XML files, Maps etc.) of some Addons wasn't be made by me(atat_gamer / Player_Schark / SimonS), I've ony adjusted the code so, that it fits to 1C1S(1 Credit 1 Second Mond on Steam; see http://steamcommunity.com/sharedfiles/filedetails/?id=1332872024)_
+_The maincode (defined as sounds, XML files, Maps etc.) of some Addons wasn't be made by me(atat_gamer / Player_Schark / SimonS), I've ony adjusted the code so, that it fits to 1C1S(1 Credit 1 Second Mond on Steam (see http://steamcommunity.com/sharedfiles/filedetails/?id=1332872024) if the main author want that I've to remove the addon it will be removed, if he can prove that he is the main author of the mod (written)_
