@@ -16,10 +16,11 @@ Available Addons:
 * [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [HEROES-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [LiteEAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
-* [Lite-FOC(https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
+* [Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
 * [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
 * [NO-AI-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai-lite)
 * [MAPS-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps)
+* [MAPS-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 * [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
 * [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
@@ -64,7 +65,16 @@ Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\3
 ### Explanation:
 this addon adds a lot of maps, that you can play
 ### How to install:
-Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-Lite-FOC`
+Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\Maps-Addon-FOC`
+
+***
+
+## Maps-Lite:
+### Explanation:
+this addon adds a lot of maps, that you can play
+### How to install:
+Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\Maps-Addon-Lite-FOC`
+
 ***
 
 ## RAW:
