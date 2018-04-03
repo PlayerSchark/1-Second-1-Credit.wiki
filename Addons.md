@@ -20,7 +20,8 @@ Available Addons:
 * [NO-AI-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
 * [NO-AI-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
-
+* [Donation](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
+* [Disclaimer](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
 ***
 
 ## HEROES:
@@ -75,10 +76,16 @@ Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://
 
 Then you can set the modpath in Steam.
 For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-FOC`
+
+***
+
+## Donation
+I've spend a lot of sparetime into this projekt and sometimes it was hart to me to fix some bugs and make it better and more efficient for you. So if you want to spend me a drink give me a small 
+[URL=https://www.paypal.me/Schark]donation[/url] 
 \
 \
 \
 \
 \
-_Disclaimer:_\
+###### _Disclaimer:_
 _The maincode (defined as sounds, XML files, Maps etc.) of some Addons wasn't be made by me(atat_gamer / Player_Schark / SimonS), I've ony adjusted the code so, that it fits to 1C1S(1 Credit 1 Second Mond on Steam; see http://steamcommunity.com/sharedfiles/filedetails/?id=1332872024)_
