@@ -5,7 +5,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 2. [Checking your Version](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-version)
 3. [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#cecking-your-modpath)
 4. [Game Crashed](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#game-crashed)
-5. [Start from ingame](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#start-fom-ingame)
+5. [Start from ingame](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#start-from-ingame)
 ***
 #### Checking your Structure:
 > Check that the Folder structure is like so (maybe there are another Folders from upcumming updates):
