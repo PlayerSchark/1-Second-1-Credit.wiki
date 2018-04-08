@@ -22,6 +22,7 @@ Available Addons:
 * [MAPS-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps)
 * [MAPS-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
+* [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
 * [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
 * [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
 ***
@@ -94,6 +95,23 @@ Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://
 
 Then you can set the modpath in Steam.
 For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-FOC`
+## Yoden:
+### Explanation:
+This is an addon, that adjusted everything in the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?id=1172650432) to 1C1S.
+
+### How to install:
+Extract  the `Yoden-FOC`folder from `YodenAddon.zip` Maybe you need [Winrar](https://www.win-rar.com/download.html?&L=1) to do that. Than check that the following folders and documents are in the main folder(the folder with the mod ID `1332872024`)
+
+`Steam\steamapps\workshop\content\32470\1332872024`
+> * Data
+> * EAW
+> * FOC
+> * Yoden-FOC
+> * changelog.txt
+> * main_image.jpg
+
+Then you can set the modpath in Steam.
+For the Yodenaddon the modpath is `Modpath=..\..\..\workshop\content\32470\1332872024\Yoden-FOC`
 
 ***
 
