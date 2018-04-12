@@ -4,4 +4,6 @@ Here is my TODO-List
 - make a CW Addon
 - make a "Thrawns Revenge" Addon
 
+- make a new mod with kyle Kartann - desroyer of the worlds and Grand Emperor Leader of the Galaxy Dark Lord of the Sith Darth JarJar Binks
+
 *If you've any ideas write it to me ;D*
