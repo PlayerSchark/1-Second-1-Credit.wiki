@@ -8,13 +8,10 @@ Addon Modpathsyntax: `Modpath=..\..\..\workshop\content\32470\ADDON_ID`
 
 Example:
 
-Modname: _YodenMod_ 
-
-Addonname: _Yoden_
-
-Gameversion: _FOC_
-
-Mod ID: _1404306852_
+* Modname: _YodenMod_ 
+* Addonname: _Yoden_
+* Gameversion: _FOC_
+* Mod ID: _1404306852_
 
 
 => Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
