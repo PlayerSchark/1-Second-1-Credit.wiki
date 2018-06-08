@@ -32,5 +32,4 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 > * Check, that you use a FOC-Version if you want to start FOC with a mod.
 > * Check, that you use a EAW-Version if you want to start EAW with a mod.
 #### Start from ingame:
-> * You are able to launch 1C1S from ingame but before check that your modpath is empty. Nevertheless, it is highly recommended to start the mod via modpath yet!
-> * You are only able to lauch 1C1S from FOC (IG-Launch for EAW is not supported). You have to start the EAW version via modpath `Modpath=..\..\..\workshop\content\32470\1332872024\EAW`
+> * You are able to launch the most of the 1C1S Addons from ingame but before check that your startoptions are empty. Nevertheless, it is highly recommended to start the mod via modpath yet!
