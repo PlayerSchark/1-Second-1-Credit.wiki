@@ -1,5 +1,6 @@
 **How to install The Mod:**
 ### EAW
+> ### Before
 > * press the subscribe button
 > * wait til it is downladed
 > * download the Core
@@ -17,7 +18,7 @@
 > * Steam launches EAW again, by itself. Then the mod shoud be installed, and you can Play
 
 ### FOC
-> ### First Way
+> ### Before
 > * press the subscribe button
 > * wait til it is downladed
 > * download the core
