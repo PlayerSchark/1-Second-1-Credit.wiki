@@ -2,6 +2,8 @@
 ### EAW
 > * press the subscribe button
 > * wait til it is downladed
+> * download the Core
+> ### Frist Way
 > * go to your Library
 > * go in the rider games
 > * choose `Star Wars™ Empire at War: Gold Pack` in the sidebar
@@ -9,18 +11,24 @@
 > * klcik on properties (at the bottom)
 > * (general)Startoptions
 > * and write `Modpath=..\..\..\workshop\content\32470\1332872024\EAW`
+> ### Second Way
+> * Launch EAW in Vanilla
+> * go to Mods `Options>Mods` and select `1 Credit 1 Second` 
+> * Steam launches EAW again, by itself. Then the mod shoud be installed, and you can Play
 
 ### FOC
 > ### First Way
 > * press the subscribe button
 > * wait til it is downladed
+> * download the core
+> ### Frist Way
 > * go to your Library
 > * go in the rider games
 > * choose `Forces of Corruption` in the sidebar
 > * Rightklick on the gamename
 > * klcik on properties (at the bottom)
 > * (general)Startoptions
-> * and write `Modpath=..\..\..\workshop\content\32470\1332872024\FOC`
+> * and write `Modpath=..\..\..\workshop\content\32470\1332872024`
 > ### Second Way
 > * Launch FOC in Vanilla
 > * go to Mods `Options>Mods` and select `1 Credit 1 Second` 
