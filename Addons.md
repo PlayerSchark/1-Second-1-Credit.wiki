@@ -1,18 +1,26 @@
-To combine it with other mods you have to download the mod. Now if you wish to Play it with other mods you have to lauch the right addon for your mod, **it is highly important that you've the same version installed, that is comaptible for the Game!**
+Here you'll see a list of the available Addons and the needed main mod to play the Addon
 
-Versionsyntax: `Name-RequiredGame`
+To combine it with other mods you have to download the Core. Now if you wish to Play it with other mods you have to lauch the right addon for your mod, **it is highly important that you've the same version of the mod installed, that is comaptible for the Game! You also need the Core**(yes, I've written this twice)
 
 
-Addon Modpathsyntax: `Modpath=..\..\..\workshop\content\32470\1332872024\ADDON_NAME`
+
+Addon Modpathsyntax: `Modpath=..\..\..\workshop\content\32470\ADDON_ID`
 
 Example:
 
-Modname: _NO-AI_ for _FOC_:
-`Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-FOC`
+Modname: _YodenMod_ 
+Addonname: _Yoden_
+Gameversion: _FOC_
+Mod ID: _1404306852_
+
+=> Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
 
 
 
 Available Addons:
+* [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
+
+Available Addons in the Future:
 * [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [HEROES-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [LiteEAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
@@ -95,23 +103,18 @@ Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://
 
 Then you can set the modpath in Steam.
 For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-FOC`
+
+
 ## Yoden:
 ### Explanation:
 This is an addon, that adjusted everything in the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?id=1172650432) to 1C1S.
 
 ### How to install:
-Extract  the `Yoden-FOC`folder from `YodenAddon.zip` Maybe you need [Winrar](https://www.win-rar.com/download.html?&L=1) to do that. Than check that the following folders and documents are in the main folder(the folder with the mod ID `1332872024`)
-
-`Steam\steamapps\workshop\content\32470\1332872024`
-> * Data
-> * EAW
-> * FOC
-> * Yoden-FOC
-> * changelog.txt
-> * main_image.jpg
-
+Download the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?), download the [Yoden Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1404306852), download the 
 Then you can set the modpath in Steam.
-For the Yodenaddon the modpath is `Modpath=..\..\..\workshop\content\32470\1332872024\Yoden-FOC`
+
+Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
+
 
 ***
 
