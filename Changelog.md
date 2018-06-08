@@ -1,5 +1,6 @@
 > Changelog:
 
+> - 2.0 Complete recode. Projekt split into multiple Objects in the workshop. Check the Changelog of the Addons
 > - 1.12 Added Yoden-FOC Addon; Added splashes to the Maps Addons; Music in all FOC-Mods,FOC-Addons,EAW-Mods,EAW-Addons should now be work
 > - 1.11 Added Maps Addon; fixed some small Bugs
 > - 1.10 Added NO-AI-Lite addon; Added 1C1S-Lite-EAW; Added 1C1S-Lite-FOC; fixed soundbugs 
