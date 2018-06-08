@@ -18,8 +18,10 @@ Example:
 
 
 
-Available Addons:
+Overview:
 * [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
+* [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
+* [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
 
 Available Addons in the Future:
 * [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
@@ -31,9 +33,7 @@ Available Addons in the Future:
 * [MAPS-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps)
 * [MAPS-Lite-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#maps-lite)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
-* [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
-* [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
-* [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
+
 ***
 
 ## HEROES:
