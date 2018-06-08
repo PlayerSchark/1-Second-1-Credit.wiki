@@ -10,26 +10,26 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 #### Checking your Structure:
 > Check that the Folder structure is like so (maybe there are another Folders from upcumming updates):
 >
-> 1332872024\ \
+> MOD-ID(here is an long number)\ \
 >  ├Data\
->  ├EAW\
->  │ └──Data\
->  ├FOC\
->  │ └──Data\
->  ├No-AI-Addon\
->  │ └──Data\
->  ├RAW-Foc\
->  │ └──Data\
->  ├changelog.txt\
->  └main_image.jpg\
+>  | ├── Art
+>  | ├── Audio
+>  | ├── CustomMaps
+>  | ├── Resources
+>  | ├── Scripts
+>    └── **XML**
+
 #### Checking your Version:
-> * maybe you don't have the latest Version Installed. Check that the latest Uploadtext in `changelog.txt` is the same as [here](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Changelog) and on [Steam](http://steamcommunity.com/sharedfiles/filedetails/changelog/1332872024)
+> * maybe you don't have the latest version Installed. To check that you've to look into your download course on steam.
+
 #### Cecking your Modpath:
-> * to start your Game with a specified mod you have to slect a modpath the general Modpathsyntax is `Modpath=..\..\..\workshop\content\32470\1332872024\ADDON_NAME` e.g. `Modpath=..\..\..\workshop\content\32470\1332872024\NO-AI-FOC`
-> * the exception here is that FOC can be started from Ingame (**only FOC**)
+> * to start your Game with a specified Addon you have to slect a modpath the general Modpathsyntax is `Modpath=..\..\..\workshop\content\32470\ADDON_ID` e.g. `Modpath=..\..\..\workshop\content\32470\1332872024` or `Modpath=..\..\..\workshop\content\32470\1404306852`
+> * sometimes you are able to start your choosen addon from ingame.
+
 #### Game Crashed:
-> * Some times the game crashes, because there are to many Units (Entities) on the field, to fix that you can install the [NO-AI-FOC Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#no-ai)
+> * Some times the game crashes, because there are to many Units (Entities) on the field, to fix that you can install the [NO-AI Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons) or the [Lite Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons)
 > * Check, that you use a FOC-Version if you want to start FOC with a mod.
 > * Check, that you use a EAW-Version if you want to start EAW with a mod.
+
 #### Start from ingame:
-> * You are able to launch the most of the 1C1S Addons from ingame but before check that your startoptions are empty. Nevertheless, it is highly recommended to start the mod via modpath yet!
+> * You are able to launch the most of the 1C1S Addons from ingame but before check that your startoptions are **empty**. Nevertheless, it is highly recommended to start the mod via modpath yet!
