@@ -13,7 +13,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 >
 > MOD-ID(here is an long number)\ \
 >  ├Data\
-> > | ├── Art
+> >  | ├── Art
 > >  | ├── Audio
 > >  | ├── CustomMaps
 > >  | ├── Resources
@@ -34,7 +34,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 > do it how in the following order:
 > * 1. Unsubscribe
 > * 2. Delete the Folder with the Mod/AddonID
-> * 3. Subscribe again
+> * 3. Subscribe again 
 
 #### Game Crashed:
 > * Some times the game crashes, because there are to many Units (Entities) on the field, to fix that you can install the [NO-AI Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons) or the [Lite Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons)
