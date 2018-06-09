@@ -14,10 +14,15 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 > MOD-ID(here is an long number)\ \
 >  ├Data\
 > >  | ├── Art
+>
 > >  | ├── Audio
+>
 > >  | ├── CustomMaps
+>
 > >  | ├── Resources
+>
 > >  | ├── Scripts
+>
 > >   └── **XML**
 
 #### Checking your Version:
