@@ -1,5 +1,5 @@
 The Most Problem by my mod, is the Installation. The following instructions will give you a Checklist, how you can Fix your Problems.
-If this not helpfull do not be afraid to ask me a question on steam _(not via Friendchat)_. But if you do that, give me some infos, that I can help you better. [(Infos that i Need)](http://steamcommunity.com/workshop/filedetails/discussion/1332872024/1698294337772038318/)
+If this not helpfull do not be afraid to ask me a question on steam. But if you do that, give me some infos, that I can help you better. [(Infos that i Need)](http://steamcommunity.com/workshop/filedetails/discussion/1332872024/1698294337772038318/)
 #### Overwiew
 1. [Checking your Structure](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-structure)
 2. [Checking your Version](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-version)
