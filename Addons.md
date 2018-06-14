@@ -93,7 +93,7 @@ Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\3
 This is an addon, that let you Play **R**epublic **A**t **W**ar (RAW)
 
 ### How to install:
-Download [RAW](https://steamcommunity.com/sharedfiles/filedetails/?id=1129810972), download the [RAW Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1410025480), download the [Core](https://steamcommunity.com/workshop/filedetails/?id=1403660717)
+Download [RAW](https://steamcommunity.com/sharedfiles/filedetails/?id=1129810972), download the [RAW Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1410025480), download the [Core](https://steamcommunity.com/sharedfiles/filedetails/?id=1338717200)
 Then you can set the modpath in Steam.
 
 For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1410025480`
