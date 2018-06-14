@@ -9,9 +9,9 @@
 > * go in the rider games
 > * choose `Star Wars™ Empire at War: Gold Pack` in the sidebar
 > * Rightklick on the gamename
-> * klcik on properties (at the bottom)
+> * klick on properties (at the bottom)
 > * (general)Startoptions
-> * and write `Modpath=..\..\..\workshop\content\32470\1332872024\EAW`
+> * and write `Modpath=..\..\..\workshop\content\32470\1403665381`
 > ### Second Way
 > * Launch EAW in Vanilla
 > * go to Mods `Options>Mods` and select `1 Credit 1 Second` 
@@ -25,9 +25,9 @@
 > ### Frist Way
 > * go to your Library
 > * go in the rider games
-> * choose `Forces of Corruption` in the sidebar
+> > * choose `Foreces of Corruption` or if you've bought the gold pack`Star Wars™ Empire at War: Gold Pack` in the sidebar
 > * Rightklick on the gamename
-> * klcik on properties (at the bottom)
+> * klick on properties (at the bottom)
 > * (general)Startoptions
 > * and write `Modpath=..\..\..\workshop\content\32470\1332872024`
 > ### Second Way
