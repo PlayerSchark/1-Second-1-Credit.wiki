@@ -3,7 +3,7 @@ If this not helpfull do not be afraid to ask me a question on steam. But if you 
 #### Overwiew
 1. [Checking your Structure](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-structure)
 2. [Checking your Version](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-version)
-3. [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#cecking-your-modpath)
+3. [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-modpath)
 4. [No 1 Credit 1 Second](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#no-1-credit-1-second)
 5. [Game Crashed](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#game-crashed)
 6. [Start from ingame](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#start-from-ingame)
@@ -39,16 +39,11 @@ If this not helpfull do not be afraid to ask me a question on steam. But if you 
 > * 2. Delete the Folder with the Mod/AddonID
 > * 3. Subscribe again 
 
-#### Cecking your Modpath:
+#### Checking your Modpath:
 > * to start your Game with a specified Addon you have to slect a modpath. The general Modpathsyntax is `Modpath=..\..\..\workshop\content\32470\ADDON_ID` e.g. `Modpath=..\..\..\workshop\content\32470\1332872024` or `Modpath=..\..\..\workshop\content\32470\1404306852`
 > * sometimes you are able to start your choosen addon from ingame.
-> * You normally can find the Modpath id in the following folder `C:\Program Files (x86)\Steam\steamapps\workshop\content\32470` there are a lot of numbers. Check this numbers. Sometimes the Icon of a mod is in the Folder if that isn't go into the folder Select `Data` than go to  `Textures` and search for `spash.dds` or ´Splash.dds´ in this picture, you can usually recognize which mod or addon it is. An than you know the Mod ID (the Name of the Folder).
+> * More about the ADDON_ID is [HERE](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addon-Mod-ID)
 
-Example:
- The picture in the Followin Folder `C:\Program Files (x86)\Steam\steamapps\workshop\content\32470\1332872024\Data\Art\Textures` with the Name `spash.dds` looks like so:
-![](http://37.114.40.28/images/splash.png)
-
-And now you know it is the 1C1S mod as Version FOC
 
 #### No 1 Credit 1 Second
 > Sometimes the Game doesn't accept 1C1S, to fix that you've to do:
