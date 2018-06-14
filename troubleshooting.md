@@ -34,8 +34,10 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 > * You normally can find the Modpath id in the following folder `C:\Program Files (x86)\Steam\steamapps\workshop\content\32470` there are a lot of numbers. Check this numbers. Sometimes the Icon of a mod is in the Folder if that isn't go into the folder Select `Data` than go to  `Textures` and search for `spash.dds` or ´Splash.dds´ in this picture, you can usually recognize which mod or addon it is. An than you know the Mod ID (the Name of the Folder).
 
 Example:
- C:\Program Files (x86)\Steam\steamapps\workshop\content\32470\1332872024\Data\Art\Textures
-![Splash.dds](http://37.114.40.28/images/splash.png)
+ The picture in the Followin Folder `C:\Program Files (x86)\Steam\steamapps\workshop\content\32470\1332872024\Data\Art\Textures` with the Name `spash.dds` looks like so:
+![](http://37.114.40.28/images/splash.png)
+
+And now you know it is the 1C1S mod as Version FOC
 
 #### No 1 Credit 1 Second
 > Sometimes the Game doesn't accept 1C1S, to fix that you've to do:
