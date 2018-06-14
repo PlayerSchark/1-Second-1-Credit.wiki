@@ -9,7 +9,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 6. [Start from ingame](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#start-from-ingame)
 ***
 #### Checking your Structure:
-> Check that the Folder structure is like so (maybe there are another Folders from upcumming updates):
+> Check that the Folder structure of your mod, it is named with the [ModID](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#cecking-your-modpath), is like so (maybe there are another Folders from upcumming updates):
 >
 > MOD-ID(here is an long number)\ \
 >  ├Data\
@@ -29,7 +29,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 > * maybe you don't have the latest version Installed. To check that you've to look into your download course on steam.
 
 #### Cecking your Modpath:
-> * to start your Game with a specified Addon you have to slect a modpath the general Modpathsyntax is `Modpath=..\..\..\workshop\content\32470\ADDON_ID` e.g. `Modpath=..\..\..\workshop\content\32470\1332872024` or `Modpath=..\..\..\workshop\content\32470\1404306852`
+> * to start your Game with a specified Addon you have to slect a modpath. The general Modpathsyntax is `Modpath=..\..\..\workshop\content\32470\ADDON_ID` e.g. `Modpath=..\..\..\workshop\content\32470\1332872024` or `Modpath=..\..\..\workshop\content\32470\1404306852`
 > * sometimes you are able to start your choosen addon from ingame.
 > * You normally can find the Modpath id in the following folder `C:\Program Files (x86)\Steam\steamapps\workshop\content\32470` there are a lot of numbers. Check this numbers. Sometimes the Icon of a mod is in the Folder if that isn't go into the folder Select `Data` than go to  `Textures` and search for `spash.dds` or ´Splash.dds´ in this picture, you can usually recognize which mod or addon it is. An than you know the Mod ID (the Name of the Folder).
 
