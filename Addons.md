@@ -20,6 +20,7 @@ Example:
 
 Overview:
 * [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
+* [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 * [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
 * [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
 
@@ -92,7 +93,8 @@ Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\3
 This is an addon, that let you Play **R**epublic **A**t **W**ar (RAW)
 
 ### How to install:
-Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://www.win-rar.com/download.html?&L=1) to do that. Than check that the following folders and documents are in the main folder(the folder with the mod ID `1332872024`)
+Download [RAW](https://steamcommunity.com/sharedfiles/filedetails/?id=1129810972), download the [RAW Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1410025480), download the [Core](https://steamcommunity.com/workshop/filedetails/?id=1403660717)
+Then you can set the modpath in Steam.
 
 `Steam\steamapps\workshop\content\32470\1332872024`
 > * Data
@@ -103,7 +105,7 @@ Extract  the `RAW-FOC`folder from `RAWAddon.zip`Maybe you need [Winrar](https://
 > * main_image.jpg
 
 Then you can set the modpath in Steam.
-For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-FOC`
+For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1410025480`
 
 
 ## Yoden:
@@ -111,7 +113,7 @@ For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1332872024\RAW-
 This is an addon, that adjusted everything in the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?id=1172650432) to 1C1S.
 
 ### How to install:
-Download the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?), download the [Yoden Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1404306852), download the 
+Download the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?), download the [Yoden Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1404306852), download the [Core](https://steamcommunity.com/workshop/filedetails/?id=1403660717)
 Then you can set the modpath in Steam.
 
 Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
