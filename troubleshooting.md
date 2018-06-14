@@ -25,8 +25,19 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 >
 > >   └── **XML**
 
+> if it isn't so delete the Folder with the Addon/Mod ID and resubscripe
+> do it how in the following order:
+> * 1. Unsubscribe
+> * 2. Delete the Folder with the Mod/AddonID
+> * 3. Subscribe again 
+
 #### Checking your Version:
 > * maybe you don't have the latest version Installed. To check that you've to look into your download course on steam.
+> if Steam doesn't autoupdate the mod you can select under `properties -> Updates` your Update priority. And if Steam now doesn't download the mod, i reccomend the following steps:
+> do it exactly how in the following order:
+> * 1. Unsubscribe
+> * 2. Delete the Folder with the Mod/AddonID
+> * 3. Subscribe again 
 
 #### Cecking your Modpath:
 > * to start your Game with a specified Addon you have to slect a modpath. The general Modpathsyntax is `Modpath=..\..\..\workshop\content\32470\ADDON_ID` e.g. `Modpath=..\..\..\workshop\content\32470\1332872024` or `Modpath=..\..\..\workshop\content\32470\1404306852`
