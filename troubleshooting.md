@@ -4,7 +4,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 1. [Checking your Structure](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-structure)
 2. [Checking your Version](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-version)
 3. [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#cecking-your-modpath)
-4. [No 1 Crédit 1 Second](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#no-1-credit-1-second
+4. [No 1 Crédit 1 Second](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#no-1-credit-1-second)
 5. [Game Crashed](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#game-crashed)
 6. [Start from ingame](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#start-from-ingame)
 ***
