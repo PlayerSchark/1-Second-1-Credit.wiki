@@ -96,15 +96,6 @@ This is an addon, that let you Play **R**epublic **A**t **W**ar (RAW)
 Download [RAW](https://steamcommunity.com/sharedfiles/filedetails/?id=1129810972), download the [RAW Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1410025480), download the [Core](https://steamcommunity.com/workshop/filedetails/?id=1403660717)
 Then you can set the modpath in Steam.
 
-`Steam\steamapps\workshop\content\32470\1332872024`
-> * Data
-> * EAW
-> * FOC
-> * RAW-FOC
-> * changelog.txt
-> * main_image.jpg
-
-Then you can set the modpath in Steam.
 For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1410025480`
 
 
@@ -116,7 +107,7 @@ This is an addon, that adjusted everything in the [Yodenmod](https://steamcommun
 Download the [Yodenmod](https://steamcommunity.com/sharedfiles/filedetails/?), download the [Yoden Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1404306852), download the [Core](https://steamcommunity.com/workshop/filedetails/?id=1403660717)
 Then you can set the modpath in Steam.
 
-Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
+For Yoden the modpath is  Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
 
 
 ***
