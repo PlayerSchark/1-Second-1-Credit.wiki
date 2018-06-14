@@ -35,7 +35,7 @@ If this not helpfull do not be afraid to ask me a question on steam _(not via Fr
 
 Example:
  C:\Program Files (x86)\Steam\steamapps\workshop\content\32470\1332872024\Data\Art\Textures
-![Splash.dds](http://37.114.40.28/images/splash.dds)
+![Splash.dds](http://37.114.40.28/images/splash.png)
 
 #### No 1 Credit 1 Second
 > Sometimes the Game doesn't accept 1C1S, to fix that you've to do:
