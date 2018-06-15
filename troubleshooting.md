@@ -50,10 +50,10 @@ If this not helpfull do not be afraid to ask me a question on steam. But if you 
 > [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#cecking-your-modpath)
 > or delete the Folder with the Addon/Mod ID and resubscripe
 > do it how in the following order:
-> * 1.: Unsubscribe
-> * 2.: Delete the Folder with the Mod/AddonID
-> * _More About this [here](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addon-Mod-ID)_
-> * 3.: Subscribe again 
+> * 1. Unsubscribe
+> * 2. Delete the Folder with the Mod/AddonID
+>   _More About this [here](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addon-Mod-ID)_
+> * 3. Subscribe again 
 
 #### Game Crashed:
 > * Some times the game crashes, because there are to many Units (Entities) on the field, to fix that you can install the [NO-AI Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons) or the [Lite Addon](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons)
