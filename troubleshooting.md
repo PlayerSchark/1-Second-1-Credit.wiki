@@ -51,7 +51,8 @@ If this not helpfull do not be afraid to ask me a question on steam. But if you 
 > or delete the Folder with the Addon/Mod ID and resubscripe
 > do it how in the following order:
 > * 1. Unsubscribe
-> * 2. Delete the Folder with the Mod/AddonID _More About this [here](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addon-Mod-ID)_
+> * 2. Delete the Folder with the Mod/AddonID
+> *    _More About this [here](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addon-Mod-ID)_
 > * 3. Subscribe again 
 
 #### Game Crashed:
