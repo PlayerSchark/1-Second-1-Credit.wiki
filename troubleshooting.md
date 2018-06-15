@@ -47,7 +47,7 @@ If this not helpfull do not be afraid to ask me a question on steam. But if you 
 
 #### No 1 Credit 1 Second
 > Sometimes the Game doesn't accept 1C1S, to fix that you've to do:
-> [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#cecking-your-modpath)
+> [Checking your Modpath](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/troubleshooting#checking-your-modpath)
 > or delete the Folder with the Addon/Mod ID and resubscripe
 > do it how in the following order:
 > * 1. Unsubscribe
