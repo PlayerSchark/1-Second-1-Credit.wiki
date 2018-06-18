@@ -1,6 +1,6 @@
 1 Credit 1 Second have a small API. To use it include in your FactionFiles.xml the following code:
- <File>..\..\..\1338717200\API\1Credit1Second.xml</File> (({test}))
-If you use this API you *MUST* enter the following Code (({test})) in Musicevents.xml:
+ <File>..\..\..\1338717200\API\1Credit1Second.xml</File> 
+If you use this API you *MUST* enter the following code in Musicevents.xml:
 
    <MusicEvent Name="Main_Menu_Music_Event">
         <Files>..\..\..\1338717200\API\1Credit1Second.mp3</Files>
