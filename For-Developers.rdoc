@@ -12,4 +12,4 @@ If you use this API you *MUST* enter the following code in Musicevents.xml:
 
 If you don't do that, you are not allowed to use this API! If you use it nevertheless, I'll report you on Steam!
 
-Also I wanna be informed on my [Discord Server](http://discord.gg), that you use my code
+Also I wanna be informed on my Discord Server, that you use my code.
