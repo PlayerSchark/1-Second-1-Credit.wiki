@@ -19,6 +19,7 @@ Example:
 
 
 Overview:
+* [AOTR-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#aotr)
 * [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 * [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
@@ -85,6 +86,19 @@ Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\3
 this addon adds a lot of maps, that you can play
 ### How to install:
 Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\32470\1332872024\Maps-Addon-Lite-FOC`
+
+***
+## AOTR:
+### Explanation:
+This is an addon, that let you Play AOTR
+
+### How to install:
+Download [AOTR](https://steamcommunity.com/workshop/filedetails/?id=1397421866), download the [AOTR Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1414755313), download the [Core](https://steamcommunity.com/sharedfiles/filedetails/?id=1338717200)
+Then you can set the modpath in Steam.
+
+For the AOTR Addon the modpath is  `Modpath=..\..\..\workshop\content\32470\1414755313[`
+
+
 
 ***
 
