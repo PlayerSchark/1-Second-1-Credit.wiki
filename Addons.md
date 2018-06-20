@@ -123,6 +123,9 @@ Then you can set the modpath in Steam.
 
 For Yoden the modpath is  Modpath: `Modpath=..\..\..\workshop\content\32470\1404306852`
 
+### Originator:
+[@Yoden](https://steamcommunity.com/profiles/76561198073176084)
+
 
 ***
 
