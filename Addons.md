@@ -106,6 +106,8 @@ Then you can set the modpath in Steam.
 
 For RAW the modpath is  `Modpath=..\..\..\workshop\content\32470\1410025480`
 
+### Originator:
+[@Anakin Sklanvenwalker](https://steamcommunity.com/profiles/76561198039237460)
 
 ## Yoden:
 ### Explanation:
