@@ -137,4 +137,4 @@ I've spend a lot of sparetime into this projekt and sometimes it was hart to me 
 \
 \
 ###### _Disclaimer:_
-_The maincode (defined as sounds, models, textures, XML files, Maps, Scripts, Texts etc.) of some Addons wasn't be made by me(atat_gamer / Player_Schark / SimonS), I've ony adjusted the code so, that it fits to 1C1S(1 Credit 1 Second Mod on Steam (see http://steamcommunity.com/sharedfiles/filedetails/?id=1332872024) if the main author want that I've to remove the addon it will be removed, if he can prove that he is the main author of the mod (written)_
+_The maincode (defined as sounds, models, textures, XML files, Maps, Scripts, Texts etc.) of some Addons wasn't be made by me(atat_gamer / Player_Schark / SimonS), I've ony adjusted the code so, that it fits to 1C1S(1 Credit 1 Second Mod on Steam (see http://steamcommunity.com/sharedfiles/filedetails/?id=1332872024) if the main author want that I've to remove the addon it will be removed, if he can prove that he is the main author of the mod (written). The Originatir of Addons, that wasn't made by me are named! That is my way to give credits._
