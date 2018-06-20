@@ -19,13 +19,14 @@ Example:
 
 
 Overview:
-* [AOTR-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#aotr)
+
 * [Yoden-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#yoden)
 * [RAW-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#raw)
 * [DONATION](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#donation)
 * [DISCLAIMER](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#disclaimer)
 
 Available Addons in the Future:
+* [AOTR-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#aotr)
 * [HEROES-EAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [HEROES-FOC](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#heroes)
 * [LiteEAW](https://github.com/PlayerSchark/1-Second-1-Credit/wiki/Addons#lite)
@@ -90,14 +91,7 @@ Go to your startoptions and set the Modpath `Modpath=..\..\..\workshop\content\3
 ***
 ## AOTR:
 ### Explanation:
-This is an addon, that let you Play AOTR
-
-### How to install:
-Download [AOTR](https://steamcommunity.com/workshop/filedetails/?id=1397421866), download the [AOTR Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1414755313), download the [Core](https://steamcommunity.com/sharedfiles/filedetails/?id=1338717200)
-Then you can set the modpath in Steam.
-
-For the AOTR Addon the modpath is  `Modpath=..\..\..\workshop\content\32470\1414755313[`
-
+This Addon is temporarily canceled because leagally Problems.
 
 
 ***
